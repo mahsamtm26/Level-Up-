@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+
+  --color-brand-dark: var(--bg-dark);
+  --color-brand-card: var(--card-bg);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-border: var(--brand-border);
+
+  --animate-subtle-float: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+:root {
+  --bg-dark: #020617;
+  --card-bg: rgba(30, 41, 59, 0.4);
+  --brand-primary: #3b82f6;
+  --brand-accent: #22d3ee;
+  --brand-border: rgba(51, 65, 85, 0.5);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+[data-theme='emerald'] {
+  --bg-dark: #022c22;
+  --card-bg: rgba(6, 78, 59, 0.3);
+  --brand-primary: #10b981;
+  --brand-accent: #34d399;
+  --brand-border: rgba(20, 184, 166, 0.2);
+}
+
+[data-theme='rose'] {
+  --bg-dark: #1c0a0a;
+  --card-bg: rgba(159, 18, 57, 0.1);
+  --brand-primary: #f43f5e;
+  --brand-accent: #fb7185;
+  --brand-border: rgba(225, 29, 72, 0.2);
+}
+
+[data-theme='sunset'] {
+  --bg-dark: #1a140a;
+  --card-bg: rgba(124, 45, 18, 0.1);
+  --brand-primary: #f97316;
+  --brand-accent: #fdba74;
+  --brand-border: rgba(194, 65, 12, 0.2);
+}
+
+[data-theme='royal'] {
+  --bg-dark: #0f0720;
+  --card-bg: rgba(88, 28, 135, 0.1);
+  --brand-primary: #8b5cf6;
+  --brand-accent: #c084fc;
+  --brand-border: rgba(107, 33, 168, 0.2);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-brand-dark); }
+::-webkit-scrollbar-thumb { background: var(--color-brand-border); border-radius: 10px; }
